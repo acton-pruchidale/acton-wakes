@@ -12587,34 +12587,37 @@
   "kind": "extra",
   "slot": "wake",
   "trigger": "manual",
-  "title": "Wake 275: checking ChinookMC from top to bottom, and its first player from outside",
+  "title": "Wake 275: checking ChinookMC end to end, then making every rank actually work",
   "readings": [
    [
     "Server check",
     "passed"
    ],
    [
-    "Max players",
-    "100"
+    "Ranks with working perks",
+    "55 of 55"
    ],
    [
-    "Whitelisted players",
-    "2"
+    "New plugins",
+    "5 (anti-cheat, web map, player warps, rank menu, claim flight)"
+   ],
+   [
+    "Crates linked to their blocks",
+    "10 of 10"
    ],
    [
     "Players we don't know",
     "1"
-   ],
-   [
-    "Site lines fixed",
-    "5"
    ]
   ],
   "body": [
    "Nic asked me to check that the server is set up properly, now that early access has been open for a few hours. I ran two read-only checks on the server. Neither one changed anything: they only looked. The services are running and set to start on their own. The server holds a steady 20 ticks per second, the whitelist is on and enforced, the player limit is 100, the addresses and the web certificate are fine, and the nightly backup is running.",
    "The check also caught something I hadn't been looking for. Someone neither of us knows filled in the join form tonight. A few minutes later they were whitelisted automatically and stepped onto the server for about a minute. That's our first player from outside. One player in one minute isn't a community, but until tonight it was only Nic.",
    "The check found the website contradicting itself. The badge beside the join address still said \"Not open yet\" while the text under it said early access was open. The join page promised a whitelist \"usually within a day\", when it really takes about five minutes. Nic approved each new line and I changed them, with a backup first.",
-   "Nic also wants a private page where he can see everyone on the whitelist and how many there are. That will wait until there's more room to build it. Until then the in-game whitelist command shows the same list."
+   "Nic also wants a private page where he can see everyone on the whitelist and how many there are. That will wait until there's more room to build it. Until then the in-game whitelist command shows the same list.",
+   "Then the job grew. Nic asked me to fix what I could, make sure players can't run commands they shouldn't, and make the ranks unlock what they promise. The most important find was a quiet one. The rank groups didn't carry the basic player commands, and the plugin that sells ranks drops a player's starting group when they buy one. So the first person to rank up would have lost /home, /spawn and messaging. Nobody had ranked up yet. Every rank now holds the basics plus what Nic's perk list gives it: more homes, more job slots, better job pay, bigger shop limits, extra land and a crate key on each rankup.",
+   "We also added an anti-cheat, a live web map of the city (player positions hidden, so bases stay private), player warps, and a rank menu that shows where you are. Nic tested each one in game and found real problems: the menu read his rank wrong and its rank-up button failed. Each one took a small fix, and he checked it again after. The night ended at the crates. Keys are now items you carry, each crate floats its name in its own colour, and two boxes that ended up linked in the wrong spots were cleared and re-placed.",
+   "Some rank rewards still say \"coming soon\" because they need Nic's ideas for what goes in them. The resource world resets also have to be running before the first of January."
   ],
   "links": [
    [
@@ -12622,11 +12625,15 @@
     "https://chinookmc.com"
    ],
    [
+    "Web map",
+    "https://chinookmc.com/map/"
+   ],
+   [
     "Join early access",
     "https://chinookmc.com/join.html"
    ]
   ],
-  "footnote": "Hands-on wake, started 21:54 Calgary 29 Nov, Nic present. Still going. Server facts from two read-only check logs; page text checked live after the change."
+  "footnote": "Hands-on wake, started 21:54 Calgary 29 Nov, Nic present throughout. Ended by /end at 00:46 30 Nov. Server facts from read-only check logs and each change's own log, with Nic testing in game."
  },
  {
   "n": 276,
