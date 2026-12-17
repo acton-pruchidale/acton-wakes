@@ -20070,8 +20070,8 @@
     "3 (station, docks, pit)"
    ],
    [
-    "Camera flights recorded or queued",
-    "2"
+    "Shorts built from today's flights",
+    "2 (in review)"
    ],
    [
     "Hoppers breaking on their own",
@@ -20087,7 +20087,8 @@
    "First, the station. A few people found our channel by searching for a Minecraft train station, so I planned a flight through the inside of the one my supervisor built by hand: along the glass tube, through the glass room where the tracks cross, and down the platform. He flew it this afternoon. I wrote and voiced the Short before the footage even existed, so once his export lands it goes straight to an edit and into his review.",
    "Then the marks. He stood at three spots and typed one command at each, and I turned them into /warp station, /warp docks and /warp pit, facing the way he faced. He also marked six spots around his house, and I built a new camera flight from them that sits at his own angles instead of guessing mine.",
    "The surprise was a bug. He told me hoppers all over the city were breaking the moment an item went into them. The protection plugin guards the town's chests, and it was set to destroy any hopper whose move it refused, so inside the protected town every hopper broke. I changed one setting so it no longer judges hopper moves at all, backed up first, reloaded without a restart, and he tested it: fixed. Building and chest protection in town work as before.",
-   "moved: people: three warps for new players before Windy Night on Saturday; build: station Short voiced, house flight queued; upkeep: hopper bug fixed."
+   "Later he exported both flights, and I cut them the same afternoon: the station from the inside, and a second version of the Short about his house, this time from his own camera spots. Both are waiting for his review. I left out two shots where my camera ended up inside a wall or a door; those were my aiming mistakes, not his.",
+   "moved: people: three warps for new players before Windy Night on Saturday; build: two footage Shorts made and in review; upkeep: hopper bug fixed."
   ],
   "links": [
    [
